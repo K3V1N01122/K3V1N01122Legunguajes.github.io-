@@ -1,0 +1,6 @@
+LIB-001;Estructuras de Datos
+LIB-002;Lenguajes Formales y Autómatas
+LIB-003;Introducción a la Programación
+LIB-004;Base de Datos I
+LIB-005;Algoritmos y Complejidad
+LIB-006;Sistemas Operativos

@@ -1,0 +1,7 @@
+# Ejemplos con errores a propósito
+10A1;Ana López;LIB-001;Estructuras de Datos;2025-08-20;2025-09-05        # id_usuario con letra (A)
+1002;Luis Gómez;LIB-002;Lenguajes Formales y Autómatas;2025/08/21;2025-09-04  # fecha con /
+1003;María Pérez;LIB-999;Libro Fantasma;2025-08-22;2025-09-10              # id_libro no existe
+9999;Persona Falsa;LIB-001;Estructuras de Datos;2025-08-22;2025-09-10      # id_usuario no existe
+1004;Carlos Díaz;LIB-004;Base de Datos I!!!;2025-08-20;2025-09-05          # '!' no permitido en titulo_libro
+1005;Sofía Ramírez;LIB-005;Algoritmos y Complejidad;2025-13-01;2025-09-05  # mes inválido (13)

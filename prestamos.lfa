@@ -1,0 +1,13 @@
+# id_usuario;nombre_usuario;id_libro;titulo_libro;fecha_prestamo;fecha_devolucion
+1001;Ana López;LIB-001;Estructuras de Datos;2025-08-10;2025-08-25
+1002;Luis Gómez;LIB-002;Lenguajes Formales y Autómatas;2025-08-15;2025-09-10
+1003;María Pérez;LIB-003;Introducción a la Programación;2025-08-20;
+1001;Ana López;LIB-002;Lenguajes Formales y Autómatas;2025-08-18;2025-09-01
+1004;Carlos Díaz;LIB-004;Base de Datos I;2025-08-22;2025-09-05
+1005;Sofía Ramírez;LIB-005;Algoritmos y Complejidad;2025-08-25;
+1006;Jorge Núñez;LIB-006;Sistemas Operativos;2025-08-12;2025-08-29
+1002;Luis Gómez;LIB-001;Estructuras de Datos;2025-08-28;2025-09-12
+1003;María Pérez;LIB-005;Algoritmos y Complejidad;2025-08-29;2025-09-03
+1004;Carlos Díaz;LIB-003;Introducción a la Programación;2025-08-30;
+1005;Sofía Ramírez;LIB-004;Base de Datos I;2025-08-16;2025-08-31
+1006;Jorge Núñez;LIB-002;Lenguajes Formales y Autómatas;2025-08-05;2025-09-20
